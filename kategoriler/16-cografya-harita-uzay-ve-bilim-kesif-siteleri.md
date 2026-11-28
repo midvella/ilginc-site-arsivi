@@ -50,3 +50,9 @@
 - [Virtual Vacation](https://virtualvacation.us) — Şehirlerde sanal yürüyüş.
 - [Windy](https://www.windy.com) — Rüzgar ve fırtınaların canlı haritası.
 - [Zoom Earth](https://zoom.earth) — Dünyayı canlı uydu görüntüsüyle izleme.
+
+- [SunCalc](https://suncalc.org) — Konum ve tarihe göre güneş yönü ve yüksekliği.
+
+- [Sentinel Hub EO Browser](https://apps.sentinel-hub.com/eo-browser/) — Uydu görüntülerini keşfetme ve karşılaştırma.
+
+- [Overpass Turbo](https://overpass-turbo.eu) — OpenStreetMap verilerini sorgulama ve haritada gösterme.

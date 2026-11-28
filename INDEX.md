@@ -1,10 +1,10 @@
 # 🔎 Alfabetik Site İndeksi
 
-[← Ana dizine dön (README)](../README.md)
+[← Ana dizine dön (README)](README.md)
 
-Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Belirli bir site veya aracı arıyorsanız bu sayfada **Ctrl+F / Cmd+F** ile isim üzerinden arama yapabilir, doğrudan linke ulaşabilir veya hangi kategoride yer aldığını görebilirsiniz.
+Bu dosya, tüm kategorilerdeki **1241 linkin** tek bir alfabetik listesidir. Belirli bir site veya aracı arıyorsanız bu sayfada **Ctrl+F / Cmd+F** ile isim üzerinden arama yapabilir, doğrudan linke ulaşabilir veya hangi kategoride yer aldığını görebilirsiniz.
 
-> ⚠️ Bu indeks de [README'deki Sorumluluk Reddi ve Kullanım Şartları](../README.md#️-sorumluluk-reddi-ve-kullanım-şartları) kapsamındadır.
+> ⚠️ Bu indeks de [README'deki Sorumluluk Reddi ve Kullanım Şartları](README.md#️-sorumluluk-reddi-ve-kullanım-şartları) kapsamındadır.
 
 ---
 
@@ -56,6 +56,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Agar.io](https://agar.io/)** — Küçük hücrelerle başlayıp büyüme oyunu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[Age of War](https://www.ageofwar.io/)** — Çağlar boyunca savaş oyunu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[Agoodmovietowatch](https://www.agoodmovietowatch.com)** — İyi filmleri keşfetmek için öneri sitesi. <sub>· [Film, Dizi ve Müzik Keşif / İnceleme](kategoriler/12-film-dizi-ve-muzik-kesif-inceleme.md)</sub>
+- **[Ahmia](https://ahmia.fi)** — Onion hizmetleri için arama motoru. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[AI Alignment Forum](https://www.alignmentforum.org)** — Yapay zeka güvenliği ve gelişimi. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[AI Chief](https://aichief.com)** — AI araçları dizini/rehberi. <sub>· [Duvar Kağıdı, Dosya Dönüştürme ve Çeşitli Araçlar](kategoriler/29-duvar-kagidi-dosya-donusturme-ve-cesitli-araclar.md)</sub>
 - **[Ai Dream Interpreter](https://www.aidreaminterpreter.com)** — Yapay zeka destekli rüya tabirleri aracı. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
@@ -93,6 +94,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Archivinci](https://www.archivinci.com)** — Dijital tasarım ve mimari platformu. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Arduino Forum](https://forum.arduino.cc)** — Arduino projeleri ve elektronik cihazlar. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[Arena AI](https://arena.ai)** — Yapay zeka modellerini karşılaştırma platformu. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
+- **[Arkham Intelligence](https://arkhamintelligence.com)** — Blokzincir adresleri ve işlem akışları analizi. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Arkime](https://github.com/arkime/arkime)** — Büyük ölçekli paket yakalama, indeksleme ve arama sistemi (GitHub). <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Armor Games](https://armorgames.com/)** — Flash ve HTML5 oyunlar. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[Ars Technica](https://arstechnica.com)** — Teknolojik analiz ve haberler. <sub>· [Haber, Blog ve Teknoloji Medyası](kategoriler/23-haber-blog-ve-teknoloji-medyasi.md)</sub>
@@ -129,6 +131,8 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Basketball Stars](https://www.basketballstars.io/)** — 2D basketbol oyunu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[Beadifier](https://beadifier.eremes.xyz)** — Fotoğrafı boncuk (bead/Perler) desenine çeviren açık kaynak araç. <sub>· [Duvar Kağıdı, Dosya Dönüştürme ve Çeşitli Araçlar](kategoriler/29-duvar-kagidi-dosya-donusturme-ve-cesitli-araclar.md)</sub>
 - **[Beautiful.ai](https://www.beautiful.ai/)** — Otomatik tasarım düzenlemesi yapan AI sunum aracı. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
+- **[Beeceptor](https://beeceptor.com)** — Sahte API uç noktaları ve HTTP istek testi. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
+- **[Bellingcat How-Tos](https://www.bellingcat.com/resources/how-tos/)** — Açık kaynak araştırma ve doğrulama rehberleri. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Bensound](https://www.bensound.com)** — Royalty-free müzik kütüphanesi. <sub>· [Müzik & Loop Siteleri](kategoriler/36-muzik-loop-siteleri.md)</sub>
 - **[Bertha AI](https://bertha.ai/)** — WordPress ve Chrome için AI içerik yazma asistanı. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
 - **[BGJar](https://bgjar.com)** — SVG arka planlar üretme aracı. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
@@ -159,8 +163,10 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Brain Pickings](https://www.brainpickings.org)** — Sanat, bilim ve edebiyat üzerine yazılar. <sub>· [Matematik, Bilim Eğitimi ve Hesaplama Araçları](kategoriler/22-matematik-bilim-egitimi-ve-hesaplama-araclari.md)</sub>
 - **[Brain.fm](https://www.brain.fm/)** — Odaklanma, dinlenme ve uyku için işlevsel müzik üreten AI aracı. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
 - **[Breach Forums](https://breachforums.net)** — Veri sızıntıları ve siber güvenlik konuları. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
+- **[Breadcrumbs](https://www.breadcrumbs.app)** — Blokzincir işlemlerini ve adres ilişkilerini inceleme. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Britannica](https://www.britannica.com/)** — Akademik kaynak olarak kabul edilen ansiklopedi. <sub>· [Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md)</sub>
 - **[Builditapp](https://builditapp.com)** — Kodsuz uygulama/arayüz oluşturma aracı. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
+- **[BuiltWith](https://builtwith.com)** — Web sitelerinde kullanılan teknolojileri inceleme. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Business Insider](https://www.businessinsider.com)** — İş dünyası, girişimcilik ve teknoloji üzerine tartışmalar. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[Buzzfeed](https://www.buzzfeed.com)** — Eğlenceli testler ve içerikler. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 
@@ -175,6 +181,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Cartoonify](https://www.cartoonify.de)** — Fotoğrafları karikatüre çeviren AI aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[ccMixter](https://ccmixter.org)** — Creative Commons remix ve müzik topluluğu. <sub>· [Müzik & Loop Siteleri](kategoriler/36-muzik-loop-siteleri.md)</sub>
 - **[Censys](https://censys.io/)** — İnternet varlık keşfi platformu. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
+- **[Censys Search](https://search.censys.io)** — İnternet varlıkları ve sertifikalar için arama arayüzü. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[CERN Microcosm](https://microcosm.web.cern.ch)** — CERN ve parçacık fiziği hakkında interaktif içerikler. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
 - **[CGBookcase](https://www.cgbookcase.com)** — Gerçekçi PBR doku ve model kütüphanesi. <sub>· [3D Model Kütüphaneleri & Pazar Yerleri](kategoriler/30-3d-model-kutuphaneleri-pazar-yerleri.md)</sub>
 - **[CGSociety](https://forums.cgsociety.org)** — 3D sanat ve animasyon tartışmaları. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
@@ -248,6 +255,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Creatify AI](https://creatify.ai)** — Ürün linkinden otomatik sosyal medya reklam videosu üreten araç. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Creatopy](https://www.creatopy.com)** — Dijital reklam tasarım platformu. <sub>· [Video Düzenleme ve Sosyal Medya İçerik Araçları](kategoriler/08-video-duzenleme-ve-sosyal-medya-icerik-araclari.md)</sub>
 - **[CriminalIP](https://www.criminalip.io/)** — Varlık envanteri ve risk değerlendirmesi. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
+- **[Crontab.guru](https://crontab.guru/)** — Cron zamanlama ifadelerini oluşturma ve açıklamalarını görme. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[crt.sh](https://crt.sh/)** — Sertifika şeffaflığı arama motoru. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Crunchbase](https://www.crunchbase.com)** — Girişimler ve şirketler hakkında bilgi. <sub>· [Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md)</sub>
 - **[Cryptozombies](https://cryptozombies.com)** — Blockchain ve akıllı sözleşmeleri öğrenmek için oyun. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
@@ -263,6 +271,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Cursor](https://cursor.com)** — AI destekli kod editörü. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Cursors.io](https://cursors.io)** — Fare imleciyle oynanan bir bulmaca. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[Cutout.Pro](https://www.cutout.pro)** — AI arka plan kaldırma ve görsel/video geliştirme aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
+- **[CyberChef](https://gchq.github.io/CyberChef/)** — Tarayıcıda veri dönüştürme, kodlama ve analiz araçları. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 
 ## D
 
@@ -293,6 +302,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Designspiration](https://www.designspiration.com)** — Tasarım ve grafik ilham kaynağı. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
 - **[Desktop Hut](https://www.desktophut.com)** — Ücretsiz masaüstü/tarayıcı oyunları. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[DetectionLab](https://github.com/clong/DetectionLab)** — Tespit ve savunma denemeleri için hazır siber güvenlik laboratuvarı ortamı (GitHub). <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
+- **[DevDocs](https://devdocs.io/)** — Programlama dilleri ve API belgelerini tek arayüzde arama. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[DeviantArt](https://www.deviantart.com)** — Sanat ve dijital tasarım tartışmaları. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[Diep.io](https://diep.io/)** — Tank savaş oyunu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[Digital Public Library of America](https://dp.la/)** — Dijital kütüphane koleksiyonları. <sub>· [Kütüphane, Müze ve Kültürel Arşivler](kategoriler/15-kutuphane-muze-ve-kulturel-arsivler.md)</sub>
@@ -302,6 +312,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[DigitalSpy Forums](https://forums.digitalspy.com)** — Dijital medya ve teknoloji tartışmaları. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[Discord](https://www.discord.com)** — Sesli ve yazılı iletişim için sosyal platform. <sub>· [Proje Yönetimi ve İletişim Araçları](kategoriler/24-proje-yonetimi-ve-iletisim-araclari.md)</sub>
 - **[Distrosea](https://distrosea.com)** — Linux dağıtımlarını tarayıcıda test etme aracı. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
+- **[DNSChecker](https://dnschecker.org)** — DNS kayıtlarını farklı konumlardan kontrol etme. <sub>· [Alan Adı (Domain) Hizmetleri](kategoriler/25-alan-adi-domain-hizmetleri.md)</sub>
 - **[DNSDB](https://www.dnsdb.info/)** — Tarihsel DNS verisi araması. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[DNSDumpster](https://dnsdumpster.com/)** — DNS araştırma aracı. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Docker](https://www.docker.com)** — Konteynerleştirme ve DevOps araçları. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
@@ -347,8 +358,10 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Elthen's Pixel Art Shop (itch.io)](https://elthen.itch.io)** — Popüler pixel art karakter/canavar sprite'ları. <sub>· [2D Sprite, Pixel Art & Tileset Siteleri](kategoriler/33-2d-sprite-pixel-art-tileset-siteleri.md)</sub>
 - **[Emupedia](https://emupedia.net/beta/emous)** — Emülatör tabanlı retro oyun platformu. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[Encyclopedia.com](https://www.encyclopedia.com/)** — Farklı konular hakkında ansiklopedik bilgiler. <sub>· [Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md)</sub>
+- **[endoflife.date](https://endoflife.date/)** — Yazılımların sürüm ve destek bitiş tarihlerini takip etme. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Engadget](https://www.engadget.com)** — Teknolojik ürün incelemeleri ve haberleri. <sub>· [Haber, Blog ve Teknoloji Medyası](kategoriler/23-haber-blog-ve-teknoloji-medyasi.md)</sub>
 - **[Epic Games](https://www.epicgames.com)** — Oyun geliştirme ve dağıtım platformu. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
+- **[Epieos](https://epieos.com)** — E-posta ve telefon bilgileri için açık kaynak araştırması. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Escape Room Puzzles](https://www.escaperoom.com)** — Online kaçış odaları. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[Escape Simulator](https://escapesimulator.com/)** — Bulmaca tabanlı kaçış oyunu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[Europe PMC](https://europepmc.org/)** — Biyomedikal araştırmalar için akademik kaynak. <sub>· [Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md)</sub>
@@ -359,6 +372,8 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Examveda](https://www.examveda.com)** — Teknik sınav soruları ve cevapları. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[Exercism](https://exercism.io)** — Kodlama alıştırmaları ve çözüm önerileri. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[Exercism](https://exercism.org)** — Kodlama alıştırmaları platformu. <sub>· [Duvar Kağıdı, Dosya Dönüştürme ve Çeşitli Araçlar](kategoriler/29-duvar-kagidi-dosya-donusturme-ve-cesitli-araclar.md)</sub>
+- **[Exif.tools](https://exif.tools)** — Görsel ve dosya üst verilerini inceleme. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
+- **[ExplainShell](https://explainshell.com/)** — Kabuk komutlarını ve seçeneklerini kılavuz açıklamalarıyla inceleme. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[Exploding Kittens](https://explodingkittens.com)** — Eğlenceli kart oyunu. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[Exploit-DB](https://www.exploit-db.com/)** — Exploit ve güvenlik açığı arşivi. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Explore.org](https://explore.org)** — Canlı doğa ve hayvan kameraları. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
@@ -374,6 +389,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Fakeyou.com](https://fakeyou.com)** — Yapay zeka ile ses klonlama ve metin okuma. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Falling Falling](https://fallingfalling.com)** — Ekrandaki düşen renkli daireleri izleme. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[Fast.ai](https://www.fast.ai)** — Makine öğrenimi ve yapay zeka eğitimi. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
+- **[FastHook](https://www.fasthook.io)** — Uygulamalar arasında iş akışı otomasyonu. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Figma](https://www.figma.com)** — UI/UX tasarım ve prototipleme aracı. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
 - **[FinalScout](https://finalscout.com/)** — LinkedIn üzerinden e-posta bulma ve kişiselleştirilmiş e-posta yazma aracı. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
 - **[Find the Invisible Cow](https://findtheinvisiblecow.com)** — Sesi takip ederek görünmez ineği bulma. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
@@ -469,6 +485,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Google Flow (Veo 3.1)](https://labs.google/flow)** — Abone olmayan kullanıcılara günde 50 kredi veren, yüksek kalite/fizik simülasyonlu AI video aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Google Fonts](https://fonts.google.com)** — En büyük ücretsiz, açık kaynak font kütüphanesi. <sub>· [Font & Tipografi](kategoriler/34-font-tipografi.md)</sub>
 - **[Google Gruyere](https://google-gruyere.appspot.com/)** — Web güvenliği açıklarını öğretme platformu (Google). <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
+- **[Google Hacking Database](https://www.exploit-db.com/google-hacking-database)** — Güvenlik araştırmalarına yönelik arama sorguları dizini. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Google Scholar](https://scholar.google.com/)** — Akademik makaleler ve kaynaklar için Google'ın arama motoru. <sub>· [Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md)</sub>
 - **[Google Webmasters (Search Console Help)](https://support.google.com/webmasters)** — Google SEO araçları ve öneriler. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[GPTExcel](https://gptexcel.com)** — Excel için GPT destekli yardımcı araç. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
@@ -479,12 +496,14 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Grasshopper](https://grasshopper.app)** — Yeni başlayanlar için JavaScript öğreticisi. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[Gravit Designer](https://www.designer.io)** — Ücretsiz vektör tasarım ve illüstrasyon aracı. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
 - **[Grayhat Warfare](https://grayhatwarfare.com/)** — Kamuya açık S3 bucket'ları arama motoru. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
+- **[Greasy Fork](https://greasyfork.org)** — Tarayıcı kullanıcı betikleri dizini. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Grep.app](https://grep.app/)** — GitHub için kod arama motoru. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[GreyNoise](https://www.greynoise.io/)** — İnternet gürültüsü ve tehdit istihbaratı. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[GuessTheGame](https://guessthe.game/)** — Oyun ekran görüntüsünden oyunu tahmin etme. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 
 ## H
 
+- **[Habr](https://habr.com/ru)** — Yazılım geliştirme ve teknoloji üzerine Rusça makaleler yayımlayan topluluk platformu. <sub>· [Haber, Blog ve Teknoloji Medyası](kategoriler/23-haber-blog-ve-teknoloji-medyasi.md)</sub>
 - **[Hack Me](https://hackme.io)** — Algoritmalar ve güvenlik konularında interaktif öğrenme aracı. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Hack This Site](https://www.hackthissite.org/)** — Etik hackerlık becerileri geliştirme sitesi. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Hackaday.io](https://hackaday.io)** — Elektronik projeler ve yenilikçi fikirler. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
@@ -510,12 +529,16 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Highway Racer](https://highwayracer.io/)** — Sonsuz otoyol yarış oyunu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[HitPaw Edimakor](https://www.hitpaw.com)** — AI destekli video düzenleme ve efekt uygulama aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Home by Me](https://home.by.me/en/)** — Ücretsiz 2D/3D ev/iç mekan tasarım aracı. <sub>· [Sunum, CV ve Web Sitesi Oluşturma](kategoriler/03-sunum-cv-ve-web-sitesi-olusturma.md)</sub>
+- **[Hookdeck](https://hookdeck.com)** — Webhook olaylarını yönetme ve hata ayıklama. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
+- **[Hoppscotch](https://hoppscotch.io/)** — Açık kaynak API geliştirme ve istek deneme arayüzü. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Hotel Tonight](https://www.hoteltonight.com)** — Son dakika otel rezervasyon uygulaması. <sub>· [Seyahat ve Konaklama](kategoriler/17-seyahat-ve-konaklama.md)</sub>
 - **[How-To Geek](https://www.howtogeek.com)** — Teknoloji ve bilgisayar rehberleri. <sub>· [Haber, Blog ve Teknoloji Medyası](kategoriler/23-haber-blog-ve-teknoloji-medyasi.md)</sub>
 - **[HowStuffWorks](https://www.howstuffworks.com)** — İlginç ve öğretici içerikler. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
+- **[httpbin](https://httpbin.org/)** — HTTP istek ve yanıt davranışlarını test etme hizmeti. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Hugging Face](https://huggingface.co)** — AI ve makine öğrenimi modelleri platformu. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
 - **[HumanAlloy](https://humanalloy.com)** — İnsan/karakter 3D modelleri. <sub>· [3D Model Kütüphaneleri & Pazar Yerleri](kategoriler/30-3d-model-kutuphaneleri-pazar-yerleri.md)</sub>
 - **[Hunter.io](https://hunter.io/)** — E-posta adresi bulma aracı. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
+- **[Hurricane Electric BGP Toolkit](https://bgp.he.net)** — ASN, IP blokları ve BGP yönlendirme bilgileri. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Hypefury](https://hypefury.com/)** — X, LinkedIn, Instagram için otomasyon ve zamanlama aracı. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
 
 ## I
@@ -544,6 +567,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[InstantUsername](https://instantusername.com/)** — Kullanıcı adının farklı platformlarda müsait olup olmadığını kontrol etme. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Instructables](https://www.instructables.com)** — Kendin yap projeleri. <sub>· [Yemek Tarifleri ve Yaşam Tarzı](kategoriler/18-yemek-tarifleri-ve-yasam-tarzi.md)</sub>
 - **[Instructables Community](https://www.instructables.com/community)** — DIY projeler ve elektronik inşa kılavuzları. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
+- **[IntelTechniques Tools](https://inteltechniques.com/tools/)** — Açık kaynak araştırmaları için arama araçları. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[IntelTechniques – Radio Tools](https://inteltechniques.com/tools/Radio.html)** — OSINT amaçlı radyo frekansı/tarayıcı araçları listesi. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[IntelTechniques – Username Tools](https://inteltechniques.com/tools/Username.html)** — Kullanıcı adı OSINT araştırma araçları listesi. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[IntelX](https://intelx.io/)** — OSINT ve veri ihlali araması. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
@@ -575,6 +599,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Jitter](https://www.jitter.video)** — Hareketli grafik video oluşturma. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
 - **[JS Robot](https://yourcodeclass.com/js-robot)** — JavaScript ile robotları yönlendirme oyunu. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[JSFiddle](https://jsfiddle.net)** — Online kod test etme platformu. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
+- **[JSONPlaceholder](https://jsonplaceholder.typicode.com/)** — Prototip ve testler için örnek veriler sunan sahte REST API. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[JSTOR](https://www.jstor.org/)** — Tarih, edebiyat ve sosyal bilimler için akademik makaleler. <sub>· [Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md)</sub>
 - **[Jupyter Notebooks](https://jupyter.org)** — Veri bilimi ve makine öğrenimi için etkileşimli defterler. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[JustWatch](https://www.justwatch.com)** — Bir filmin/dizinin hangi yasal platformda yayında olduğunu bulma. <sub>· [Film, Dizi ve Müzik Keşif / İnceleme](kategoriler/12-film-dizi-ve-muzik-kesif-inceleme.md)</sub>
@@ -614,6 +639,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Language Guide](https://www.languageguide.org)** — Görsellerle dil öğrenme aracı. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[Lavender](https://www.lavender.ai/)** — Satış e-postalarını puanlayan ve geliştiren AI e-posta koçu. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
 - **[Layla AI](https://www.layla.ai)** — AI destekli sanal asistan uygulaması. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
+- **[LeakCheck](https://leakcheck.io)** — Veri ihlali kayıtlarında hesap maruziyeti kontrolü. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[LeakIX](https://leakix.net/)** — Bilgi sızıntıları arama motoru. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Learn Git Branching](https://learngitbranching.js.org)** — Git ve GitHub komutları için görsel öğrenme aracı. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[Learn HTML & CSS](https://learnhtmlcss.online)** — HTML ve CSS öğreten interaktif bir site. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
@@ -700,6 +726,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Mixkit (Music)](https://mixkit.co/free-stock-music)** — Ücretsiz stok müzik kütüphanesi. <sub>· [Müzik & Loop Siteleri](kategoriler/36-muzik-loop-siteleri.md)</sub>
 - **[Mixkit (Sound Effects)](https://mixkit.co/free-sound-effects)** — Ücretsiz ses efekti kütüphanesi. <sub>· [Ses Efekti (SFX) Siteleri](kategoriler/35-ses-efekti-sfx-siteleri.md)</sub>
 - **[Mobirise](https://mobirise.com)** — Sürükle-bırak web sitesi oluşturucu. <sub>· [Sunum, CV ve Web Sitesi Oluşturma](kategoriler/03-sunum-cv-ve-web-sitesi-olusturma.md)</sub>
+- **[Mockflow.io](https://mockflow.io)** — Sahte API oluşturma ve HTTP isteklerini yakalama aracı. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Mockup World](https://www.mockupworld.co)** — Ücretsiz mockup dosyaları. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
 - **[Mockups Design](https://mockups-design.com)** — Ücretsiz ürün ve cihaz mockup şablonları. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
 - **[ModMyPi Forums](https://www.modmypi.com)** — Raspberry Pi projeleri ve geliştirme. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
@@ -766,6 +793,8 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 
 - **[Observable](https://observablehq.com)** — Veriyi canlı kodla görselleştirme platformu. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[Obsidian](https://obsidian.md)** — Bağlantılı not alma / ikinci beyin uygulaması. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
+- **[OCCRP Aleph](https://aleph.occrp.org)** — Belge ve kamu kayıtları üzerinde araştırma platformu. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
+- **[OCCRP Investigations](https://www.occrp.org/en/investigations)** — Sınır ötesi araştırmacı gazetecilik dosyaları. <sub>· [Haber, Blog ve Teknoloji Medyası](kategoriler/23-haber-blog-ve-teknoloji-medyasi.md)</sub>
 - **[Ocearch.org](https://www.ocearch.org)** — Köpekbalığı ve deniz canlılarını takip etme. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
 - **[Octane AI](https://www.octaneai.com/)** — Shopify mağazaları için AI destekli ürün önerisi anketleri. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
 - **[Oddee](https://www.oddee.com)** — Garip ve eğlenceli içerikler. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
@@ -776,8 +805,11 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Onyphe](https://www.onyphe.io/)** — Siber savunma arama motoru. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Open Culture](https://www.openculture.com)** — Ücretsiz dersler ve kaynaklar. <sub>· [Haber, Blog ve Teknoloji Medyası](kategoriler/23-haber-blog-ve-teknoloji-medyasi.md)</sub>
 - **[Open Library](https://openlibrary.org/)** — Ücretsiz kitap okuma ve araştırma kaynağı. <sub>· [Kitap ve Okuma Kaynakları](kategoriler/13-kitap-ve-okuma-kaynaklari.md)</sub>
+- **[Open Source Insights](https://deps.dev/)** — Yazılım paketlerinin bağımlılıklarını ve güvenlik bildirimlerini inceleme. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Open3DModel](https://open3dmodel.com)** — Ücretsiz model arşivi. <sub>· [3D Model Kütüphaneleri & Pazar Yerleri](kategoriler/30-3d-model-kutuphaneleri-pazar-yerleri.md)</sub>
 - **[OpenAI](https://www.openai.com)** — Yapay zeka ve araştırma platformu. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
+- **[OpenAlex](https://openalex.org/)** — Bilimsel araştırmalar, yazarlar ve kurumlar için açık akademik katalog. <sub>· [Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md)</sub>
+- **[OpenCorporates](https://opencorporates.com)** — Şirketlerin kamuya açık sicil bilgilerini araştırma. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[OpenCV](https://opencv.org)** — Bilgisayarla görü için açık kaynaklı kütüphane. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
 - **[OpenGameArt Tilesets](https://opengameart.org/art-search-advanced?field_art_type_tid%5B%5D=10)** — Tileset odaklı filtreli koleksiyon. <sub>· [2D Sprite, Pixel Art & Tileset Siteleri](kategoriler/33-2d-sprite-pixel-art-tileset-siteleri.md)</sub>
 - **[OpenGameArt.org](https://opengameart.org)** — 2009'dan beri aktif, lisansa göre filtrelenebilen topluluk arşivi. <sub>· [3D Model Kütüphaneleri & Pazar Yerleri](kategoriler/30-3d-model-kutuphaneleri-pazar-yerleri.md)</sub>
@@ -785,9 +817,13 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[OpenGameArt.org (Audio)](https://opengameart.org/art-search-advanced?field_art_type_tid%5B%5D=12)** — Oyuna özel ses efekti ve müzik koleksiyonu. <sub>· [Ses Efekti (SFX) Siteleri](kategoriler/35-ses-efekti-sfx-siteleri.md)</sub>
 - **[OpenStreetMap](https://www.openstreetmap.org)** — Gönüllülerin çizdiği dünya haritası. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
 - **[Opus.pro (OpusClip)](https://opus.pro)** — Uzun videoları AI ile viral kısa klipler haline getiren video kırpma aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
+- **[OSINT Collection](https://start.me/p/rx6EZ8/osint)** — Konulara göre derlenmiş OSINT bağlantıları. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
+- **[OSINT Framework](https://osintframework.com)** — Açık kaynak araştırma araçlarını konulara göre keşfetme. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[osquery](https://github.com/osquery/osquery)** — İşletim sistemini SQL ile sorgulayan uç nokta izleme aracı (GitHub). <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
+- **[OSV](https://osv.dev/)** — Açık kaynak yazılım paketleri için güvenlik açığı veritabanı. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Our World in Data](https://ourworldindata.org/)** — Küresel istatistikler ve analizler. <sub>· [Haber, Blog ve Teknoloji Medyası](kategoriler/23-haber-blog-ve-teknoloji-medyasi.md)</sub>
 - **[Overclock.net](https://www.overclock.net)** — Bilgisayar donanımını hız aşırtma. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
+- **[Overpass Turbo](https://overpass-turbo.eu)** — OpenStreetMap verilerini sorgulama ve haritada gösterme. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
 - **[OWASP Community](https://www.owasp.org/community)** — Güvenlik açıkları ve siber güvenlik. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[OWASP Security Shepherd](https://owasp.org/www-project-security-shepherd/)** — OWASP güvenlik eğitim platformu. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 
@@ -825,6 +861,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Picwish](https://picwish.com)** — AI destekli fotoğraf düzenleme ve iyileştirme araç seti. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Pika Art](https://pika.art)** — AI ile video/sanat oluşturma aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[PineTools](https://www.pinetools.com)** — Görsel ve metin düzenleme araçları. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
+- **[Pipedream RequestBin](https://pipedream.com/requestbin)** — Webhook isteklerini toplama ve inceleme. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[PIPOYA Free RPG Character Sprites](https://pipoya.itch.io)** — Ücretsiz RPG karakter sprite'ları. <sub>· [2D Sprite, Pixel Art & Tileset Siteleri](kategoriler/33-2d-sprite-pixel-art-tileset-siteleri.md)</sub>
 - **[Piskel](https://www.piskelapp.com)** — Tarayıcı tabanlı ücretsiz sprite/pixel art editörü. <sub>· [2D Sprite, Pixel Art & Tileset Siteleri](kategoriler/33-2d-sprite-pixel-art-tileset-siteleri.md)</sub>
 - **[Pixabay](https://pixabay.com)** — Ücretsiz stok fotoğraf ve videolar. <sub>· [Stok Görsel, Video ve Ses Kaynakları](kategoriler/07-stok-gorsel-video-ve-ses-kaynaklari.md)</sub>
@@ -908,6 +945,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Refero Styles](https://styles.refero.design)** — Web tasarım stil ilham kaynağı. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
 - **[Refont](https://refont.ai)** — AI destekli yazı tipi/font oluşturma aracı. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
 - **[RefSeek](https://www.refseek.com/)** — Akademik kaynaklar için alternatif bir arama motoru. <sub>· [Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md)</sub>
+- **[regex101](https://regex101.com/)** — Düzenli ifadeleri açıklamalarla oluşturma, test etme ve hata ayıklama. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[Regie.ai](https://www.regie.ai/)** — Çok kanallı satış dizileri üreten AI içerik/otomasyon platformu. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
 - **[Reimagine Home](https://www.reimaginehome.ai)** — AI ile iç mekan/ev tasarımı yeniden hayal etme. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Remove.bg](https://www.remove.bg)** — Görsellerden arka plan kaldırma. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
@@ -918,6 +956,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[RenderNet AI](https://rendernet.ai)** — Karakter oluşturma aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Replient Fake Chat Generator](https://replient.ai/en/tools/fake-chat-generator)** — Sahte sohbet ekran görüntüsü oluşturma aracı. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[Replit](https://replit.com/)** — Tarayıcı tabanlı kodlama platformu. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
+- **[Request Catcher](https://requestcatcher.com)** — HTTP isteklerini yakalama ve inceleme. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[ResearchGate](https://www.researchgate.net/)** — Akademisyenler ve araştırmacılar için makale paylaşım ağı. <sub>· [Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md)</sub>
 - **[REST API Tutorial](https://restapitutorial.com)** — RESTful API'ler hakkında öğreticiler. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[Retro Bowl](https://retro-bowl.com/)** — Amerikan futbolu simülasyonu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
@@ -961,6 +1000,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Scribd](https://scribd.com)** — Abonelik tabanlı e-kitap, sesli kitap ve doküman okuma platformu. <sub>· [Kitap ve Okuma Kaynakları](kategoriler/13-kitap-ve-okuma-kaynaklari.md)</sub>
 - **[Scrimba](https://scrimba.com)** — JavaScript ve diğer diller için interaktif öğreticiler. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[ScummVM Games](https://www.scummvm.org/games/)** — Eski macera oyunlarını ücretsiz oynama. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
+- **[Search 0t.rocks](https://search.0t.rocks)** — Araştırma arama motoru; 24 Kasım 2026 kontrolünde alan adı çözümlenemedi. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[SearchCode](https://searchcode.com/)** — Kaynak kodu ve API arama motoru. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Security Onion](https://github.com/Security-Onion-Solutions/securityonion)** — Ağ izleme, tehdit avı ve log yönetimi için Linux dağıtımı (GitHub). <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[SecurityFocus Forums](https://www.securityfocus.com/forums)** — Bilgisayar güvenliği ve etik hacking. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
@@ -969,6 +1009,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Seedance (ByteDance)](https://seed.bytedance.com)** — Hareket ve image-to-video işlerinde güçlü AI video aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Semantic Scholar](https://www.semanticscholar.org/)** — Yapay zeka destekli akademik makale arama motoru. <sub>· [Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md)</sub>
 - **[Semgrep](https://github.com/semgrep/semgrep)** — Kaynak kodda statik analizle açık ve hata tarama aracı (GitHub). <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
+- **[Sentinel Hub EO Browser](https://apps.sentinel-hub.com/eo-browser/)** — Uydu görüntülerini keşfetme ve karşılaştırma. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
 - **[Sentry](https://sentry.io)** — Prodüksiyon hata takip platformu. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[SEO Chat Forums](https://www.seochat.com)** — SEO ve dijital pazarlama stratejileri. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[SEOmoz Community](https://www.seomoz.org/community)** — SEO stratejileri ve tartışmalar. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
@@ -994,6 +1035,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Slack](https://slack.com)** — Takım içi iletişim ve işbirliği aracı. <sub>· [Proje Yönetimi ve İletişim Araçları](kategoriler/24-proje-yonetimi-ve-iletisim-araclari.md)</sub>
 - **[Slither.io](https://slither.io/)** — Yılanı büyüterek diğerlerini yenme oyunu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[Slow Roads](https://slowroads.io/)** — Rahatlatıcı açık dünya sürüş oyunu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
+- **[Smee](https://smee.io)** — Webhook bildirimlerini yerel geliştirme ortamına iletme. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Smithsonian 3D Digitization](https://3d.si.edu)** — Müze objelerinin taranmış 3D modelleri. <sub>· [3D Model Kütüphaneleri & Pazar Yerleri](kategoriler/30-3d-model-kutuphaneleri-pazar-yerleri.md)</sub>
 - **[Smithsonian Institution](https://www.si.edu/)** — Tarih, sanat ve bilim üzerine kaynaklar / sanal müze turu. <sub>· [Kütüphane, Müze ve Kültürel Arşivler](kategoriler/15-kutuphane-muze-ve-kulturel-arsivler.md)</sub>
 - **[Snowflake](https://www.snowflake.com)** — Bulut tabanlı veri ambarı ve analiz platformu. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
@@ -1036,6 +1078,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[StumbleUpon (Mix)](https://mix.com)** — Rastgele web siteleri keşfetme. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[Submarine Cable Map](https://www.submarinecablemap.com)** — İnterneti taşıyan okyanus altı kablolarının haritası. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
 - **[Substance 3D Assets (Adobe)](https://substance3d.adobe.com/assets)** — Adobe'nin materyal/model kütüphanesi. <sub>· [Texture, Materyal (PBR) & HDRI Siteleri](kategoriler/32-texture-materyal-pbr-hdri-siteleri.md)</sub>
+- **[SunCalc](https://suncalc.org)** — Konum ve tarihe göre güneş yönü ve yüksekliği. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
 - **[Suno AI](https://suno.com)** — Yapay zeka ile müzik üretme. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Supabase](https://supabase.com)** — Postgres veritabanı ve backend altyapısı. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Super User](https://superuser.com)** — Genel teknoloji ve yazılım soruları. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
@@ -1044,6 +1087,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Suricata](https://github.com/OISF/suricata)** — Ağ IDS/IPS ve ağ güvenliği izleme motoru (GitHub). <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Surviv.io](https://surviv.io/)** — Battle royale tarzı hayatta kalma oyunu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[SVG Backgrounds](https://www.svgbackgrounds.com)** — Özelleştirilebilir SVG arka planlar. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
+- **[Svix Play](https://www.svix.com/play)** — Webhook gönderme ve alımını deneme. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Sweezy Cursors](https://sweezy-cursors.com)** — Chrome için özelleştirilmiş fare imleci (cursor) uzantısı. <sub>· [Duvar Kağıdı, Dosya Dönüştürme ve Çeşitli Araçlar](kategoriler/29-duvar-kagidi-dosya-donusturme-ve-cesitli-araclar.md)</sub>
 - **[Swishy](https://swishy.ai)** — Yapay zeka destekli tasarım aracı. <sub>· [Sunum, CV ve Web Sitesi Oluşturma](kategoriler/03-sunum-cv-ve-web-sitesi-olusturma.md)</sub>
 - **[Synthesia](https://www.synthesia.io)** — AI destekli avatar ve video oluşturma. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
@@ -1063,7 +1107,6 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[TechRadar](https://www.techradar.com)** — Teknolojik ürün incelemeleri ve haberler. <sub>· [Haber, Blog ve Teknoloji Medyası](kategoriler/23-haber-blog-ve-teknoloji-medyasi.md)</sub>
 - **[TechSoup Forums](https://forums.techsoup.org)** — Teknoloji bağışları ve nonprofit organizasyonlar. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[TechSpot Forums](https://www.techspot.com/community)** — Teknoloji ve bilgisayar tartışmaları. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
-- **[The Hustle Blower](https://thehustleblower.com/)** — İş ve startup fikirleri <sub>· [Forumlar (Startup, İş, Hikaye, Fikir)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[Techtarget](https://www.techtarget.com)** — Teknoloji endüstrisi üzerine tartışmalar. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[Telegram.js](https://telegram.js.org/)** — Telegram botları oluşturmak için JavaScript kütüphanesi. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Temp-Mail](https://temp-mail.org/)** — Geçici/tek kullanımlık e-posta adresi oluşturma. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
@@ -1086,6 +1129,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[The Detector AI](https://thedetector.ai)** — AI ile üretilmiş metin/görselleri tespit etme aracı. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[The Evolution of Trust](https://ncase.me/trust)** — Oyun teorisiyle güvenin nasıl oluştuğunu anlatan etkileşimli oyun. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[The Great Wall of China](https://www.thegreatwallofchina.org)** — Çin Seddi'nin sanal keşfi. <sub>· [Kütüphane, Müze ve Kültürel Arşivler](kategoriler/15-kutuphane-muze-ve-kulturel-arsivler.md)</sub>
+- **[The Hustle Blower](https://thehustleblower.com/)** - Gerçek hayatta işe yarayan pratik, sıra dışı iş modellerini ve girişimcilik hikayelerini paylasan platform <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[The Impossible Quiz](https://theimpossiblequiz.io/)** — Zor sorular içeren test oyunu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[The League of Moveable Type](https://www.theleagueofmoveabletype.com)** — Açık kaynak, özenle seçilmiş fontlar. <sub>· [Font & Tipografi](kategoriler/34-font-tipografi.md)</sub>
 - **[The Louvre – Sanal Tur](https://www.louvre.fr/en/visites-en-ligne)** — Louvre müzesinde sanal yürüyüş. <sub>· [Kütüphane, Müze ve Kültürel Arşivler](kategoriler/15-kutuphane-muze-ve-kulturel-arsivler.md)</sub>
@@ -1100,10 +1144,12 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Thingiverse](https://www.thingiverse.com)** — 3D baskı odaklı, dev ücretsiz model topluluğu. <sub>· [3D Model Kütüphaneleri & Pazar Yerleri](kategoriler/30-3d-model-kutuphaneleri-pazar-yerleri.md)</sub>
 - **[This is Sand](https://thisissand.com)** — Dijital kum sanatı yapma. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[This Is The Deep Sea](https://thisisthedeepsea.com)** — Okyanusun derinliklerine bir yolculuk. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
+- **[ThreatFox](https://threatfox.abuse.ch/)** — Zararlı yazılımlarla ilişkili tehdit göstergeleri veritabanı. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Thumbly](https://thumbly.ai/)** — AI ile YouTube küçük resmi (thumbnail) üretme aracı. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
 - **[Tiled Map Editor](https://www.mapeditor.org)** — Ücretsiz, açık kaynak tilemap editörü. <sub>· [Araçlar (Asset Üretimi/Düzenleme için)](kategoriler/39-araclar-asset-uretimi-duzenleme-icin.md)</sub>
 - **[timeanddate](https://www.timeanddate.com)** — Zaman, gündoğumu ve gökyüzü olayları bilgisi. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
 - **[Tindie](https://www.tindie.com)** — Elektronik ve donanım projeleri. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
+- **[TinEye](https://tineye.com)** — Tersine görsel arama. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Tinkered](https://www.tinkered.ai)** — Tarayıcıda 3D devre simülasyonu aracı (viral olan Withdiode artık kapalı, bu aktif alternatifi). <sub>· [Duvar Kağıdı, Dosya Dönüştürme ve Çeşitli Araçlar](kategoriler/29-duvar-kagidi-dosya-donusturme-ve-cesitli-araclar.md)</sub>
 - **[Tiny Desk Concerts](https://www.npr.org/sections/tiny-desk-concerts/)** — Sanatçıların mini konserlerini izleme. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[TinyPNG](https://tinypng.com)** — Görsel sıkıştırma aracı. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
@@ -1119,6 +1165,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Topview AI](https://www.topview.ai)** — Ürün linkinden otomatik "viral" tarz tanıtım videosu üreten araç. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Torgamez](https://torgamez.com)** — Torrent üzerinden oyun indirme sitesi. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[Townscaper](https://oskarstalberg.com/Townscaper/)** — Renkli şehir inşa etme oyunu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
+- **[Transform](https://transform.tools/)** — JSON, YAML, SVG ve kod biçimleri arasında dönüştürme araçları. <sub>· [Duvar Kağıdı, Dosya Dönüştürme ve Çeşitli Araçlar](kategoriler/29-duvar-kagidi-dosya-donusturme-ve-cesitli-araclar.md)</sub>
 - **[Travelgpt](https://www.travelgpt.com)** — Seyahatle ilgili GPT destekli bilgi ve öneriler. <sub>· [Yapay Zeka Araçları (Genel)](kategoriler/01-yapay-zeka-araclari-genel.md)</sub>
 - **[Treehouse](https://teamtreehouse.com)** — Online teknoloji ve yazılım geliştirme kursları. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[Trello](https://www.trello.com)** — Proje yönetimi ve işbirliği aracı. <sub>· [Proje Yönetimi ve İletişim Araçları](kategoriler/24-proje-yonetimi-ve-iletisim-araclari.md)</sub>
@@ -1161,6 +1208,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Unreal Engine](https://www.unrealengine.com)** — Oyun motoru ve geliştirme aracı. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Unscreen](https://www.unscreen.com)** — Video arka planı kaldırma. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
 - **[Unsplash](https://unsplash.com)** — Telifsiz yüksek kaliteli fotoğraflar. <sub>· [Stok Görsel, Video ve Ses Kaynakları](kategoriler/07-stok-gorsel-video-ve-ses-kaynaklari.md)</sub>
+- **[URLhaus](https://urlhaus.abuse.ch/)** — Zararlı yazılım dağıtan URL’lere ilişkin tehdit istihbaratı veritabanı. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[URLScan](https://urlscan.io/)** — Web site ve URL tarama hizmeti. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[USGS Earth Explorer](https://earthexplorer.usgs.gov/)** — Jeoloji ve arazi verileri. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
 - **[USGS Earthquake Hazards](https://earthquake.usgs.gov)** — Son depremlerin canlı listesi. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
@@ -1184,6 +1232,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Videvo](https://www.videvo.net)** — Stok videolar ve hareketli grafikler. <sub>· [Stok Görsel, Video ve Ses Kaynakları](kategoriler/07-stok-gorsel-video-ve-ses-kaynaklari.md)</sub>
 - **[Vidnoz](https://www.vidnoz.com)** — Konuşan avatar videolarında cömert ücretsiz kota sunan şablon tabanlı araç. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Vidu](https://www.vidu.com)** — Metinden/görselden video üreten AI aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
+- **[ViewDNS.info](https://viewdns.info)** — DNS, IP ve alan adı araştırma araçları. <sub>· [Alan Adı (Domain) Hizmetleri](kategoriler/25-alan-adi-domain-hizmetleri.md)</sub>
 - **[Viewmax](https://www.viewmax.io)** — AI destekli video üretim platformu (Everygen'e yönlendirilir). <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Viggle AI](https://viggle.ai)** — Statik karakter fotoğrafını fizik-temelli 3D modelle hareketli videoya dönüştüren araç. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Virtual Vacation](https://virtualvacation.us)** — Şehirlerde sanal yürüyüş. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
@@ -1213,10 +1262,13 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 - **[Watch2Gether](https://w2g.tv/)** — Arkadaşlarla senkronize video/içerik izleme platformu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[Watermark Remover](https://www.watermarkremover.io)** — AI ile filigran (watermark) kaldırma aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Wavve](https://www.wavve.co)** — Ses kayıtlarını sosyal medya videosuna çevirme. <sub>· [Video Düzenleme ve Sosyal Medya İçerik Araçları](kategoriler/08-video-duzenleme-ve-sosyal-medya-icerik-araclari.md)</sub>
+- **[Wayback Machine](https://web.archive.org)** — Web sayfalarının geçmiş arşiv kopyalarını görüntüleme. <sub>· [Kütüphane, Müze ve Kültürel Arşivler](kategoriler/15-kutuphane-muze-ve-kulturel-arsivler.md)</sub>
+- **[Wayfinder](https://wayfinder.ar.io)** — Arweave içeriklerine ağ geçidi yönlendirmesi. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Wazuh](https://github.com/wazuh/wazuh)** — Açık kaynak XDR/SIEM güvenlik izleme platformu (GitHub). <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Weavesilk](https://weavesilk.com)** — Dijital sanat yaratma. <sub>· [Tasarım, Grafik ve Görsel Kaynaklar](kategoriler/06-tasarim-grafik-ve-gorsel-kaynaklar.md)</sub>
 - **[Web Developer Forum](https://www.webdeveloper.com/forum)** — Web geliştirme hakkında her şey. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[Web Hosting Talk](https://www.webhostingtalk.com)** — Web barındırma ve internet teknolojileri. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
+- **[Webhook.site](https://webhook.site)** — HTTP isteklerini ve webhook bildirimlerini inceleme. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[WebmasterWorld](https://www.webmasterworld.com)** — Web geliştirme, SEO ve dijital pazarlama. <sub>· [Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular)](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md)</sub>
 - **[Webstudio](https://webstudio.is)** — Görsel web tasarım aracı. <sub>· [Sunum, CV ve Web Sitesi Oluşturma](kategoriler/03-sunum-cv-ve-web-sitesi-olusturma.md)</sub>
 - **[Weird or Confusing](https://weirdorconfusing.com)** — İlginç içerikler sunan site. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
@@ -1261,6 +1313,7 @@ Bu dosya, tüm kategorilerdeki **1187 linkin** tek bir alfabetik listesidir. Bel
 
 ## Y
 
+- **[Yandex Images](https://yandex.com/images)** — Görsel arama ve benzer görselleri bulma. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[YARA](https://github.com/VirusTotal/yara)** — Zararlı yazılımları kurallarla tanımlayıp sınıflandırma aracı (GitHub). <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[Yarn](https://yarn.co)** — Film/dizi repliklerinden video klip arama aracı. <sub>· [Duvar Kağıdı, Dosya Dönüştürme ve Çeşitli Araçlar](kategoriler/29-duvar-kagidi-dosya-donusturme-ve-cesitli-araclar.md)</sub>
 - **[Yarrlist](https://yarrlist.com)** — Torrent/korsan içerik indeksleme sitesi. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>

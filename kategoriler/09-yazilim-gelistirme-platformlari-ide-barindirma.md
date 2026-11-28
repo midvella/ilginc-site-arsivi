@@ -50,3 +50,37 @@
 - [GitHub Actions](https://github.com/features/actions) — CI/CD otomasyon hizmeti.
 - [Sentry](https://sentry.io) — Prodüksiyon hata takip platformu.
 - [PostHog](https://posthog.com) — Ürün analitiği platformu.
+
+- [Wayfinder](https://wayfinder.ar.io) — Arweave içeriklerine ağ geçidi yönlendirmesi.
+
+- [Webhook.site](https://webhook.site) — HTTP isteklerini ve webhook bildirimlerini inceleme.
+
+- [Pipedream RequestBin](https://pipedream.com/requestbin) — Webhook isteklerini toplama ve inceleme.
+
+- [Beeceptor](https://beeceptor.com) — Sahte API uç noktaları ve HTTP istek testi.
+
+- [Hookdeck](https://hookdeck.com) — Webhook olaylarını yönetme ve hata ayıklama.
+
+- [Svix Play](https://www.svix.com/play) — Webhook gönderme ve alımını deneme.
+
+- [Smee](https://smee.io) — Webhook bildirimlerini yerel geliştirme ortamına iletme.
+
+- [FastHook](https://www.fasthook.io) — Uygulamalar arasında iş akışı otomasyonu.
+
+- [Mockflow.io](https://mockflow.io) — Sahte API oluşturma ve HTTP isteklerini yakalama aracı.
+
+- [Request Catcher](https://requestcatcher.com) — HTTP isteklerini yakalama ve inceleme.
+
+- [BuiltWith](https://builtwith.com) — Web sitelerinde kullanılan teknolojileri inceleme.
+
+- [Greasy Fork](https://greasyfork.org) — Tarayıcı kullanıcı betikleri dizini.
+
+- [httpbin](https://httpbin.org/) — HTTP istek ve yanıt davranışlarını test etme hizmeti.
+
+- [JSONPlaceholder](https://jsonplaceholder.typicode.com/) — Prototip ve testler için örnek veriler sunan sahte REST API.
+
+- [Hoppscotch](https://hoppscotch.io/) — Açık kaynak API geliştirme ve istek deneme arayüzü.
+
+- [Open Source Insights](https://deps.dev/) — Yazılım paketlerinin bağımlılıklarını ve güvenlik bildirimlerini inceleme.
+
+- [endoflife.date](https://endoflife.date/) — Yazılımların sürüm ve destek bitiş tarihlerini takip etme.

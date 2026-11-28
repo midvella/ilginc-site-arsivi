@@ -1,10 +1,10 @@
 # 🔗 İnternet Kaynakları Listesi (Ücretsiz Yapay Zeka Araçları, Tasarım, Oyun Geliştirme ve Daha Fazlası)
 
-Yapay zeka araçları, tasarım ve stok kaynaklar, yazılım geliştirme ve siber güvenlik siteleri, akademik araştırma kaynakları, oyun geliştirme (3D model, texture, pixel art, font, ses efekti, müzik) asset siteleri, online oyunlar ve daha fazlasını kapsayan **39 kategori, 1188 linkten** oluşan derlenmiş bir kaynak/link dizinidir. Her kategori kendi dosyasında ayrı ayrı tutulur, bu sayede hem gezinmesi hem de güncellenmesi kolaydır.
+Yapay zeka araçları, tasarım ve stok kaynaklar, yazılım geliştirme ve siber güvenlik siteleri, akademik araştırma kaynakları, oyun geliştirme (3D model, texture, pixel art, font, ses efekti, müzik) asset siteleri, online oyunlar ve daha fazlasını kapsayan **39 kategori, 1241 linkten** oluşan derlenmiş bir kaynak/link dizinidir. Her kategori kendi dosyasında ayrı ayrı tutulur, bu sayede hem gezinmesi hem de güncellenmesi kolaydır.
 
 📁 Tüm kategori dosyaları [`kategoriler/`](kategoriler) klasöründe yer alır. Aşağıdaki **Kategori Haritası** bölümünden hangi kategoride ne tür linkler bulunduğunu görüp doğrudan ilgili dosyaya geçebilirsiniz.
 
-🔎 **Belirli bir site veya aracı mı arıyorsunuz?** Depoyu indirdikten sonra (veya GitHub üzerinde) [**INDEX.md**](INDEX.md) dosyasını açıp `Ctrl+F` / `Cmd+F` ile isim üzerinden arayın — 1187 linkin tamamı tek bir alfabetik listede, hangi kategoride olduğu ve doğrudan linkiyle birlikte yer alır.
+🔎 **Belirli bir site veya aracı mı arıyorsunuz?** Depoyu indirdikten sonra (veya GitHub üzerinde) [**INDEX.md**](INDEX.md) dosyasını açıp `Ctrl+F` / `Cmd+F` ile isim üzerinden arayın — 1241 linkin tamamı tek bir alfabetik listede, hangi kategoride olduğu ve doğrudan linkiyle birlikte yer alır.
 
 ---
 
@@ -57,7 +57,7 @@ Eğer bu listeyi kullanırsanız bu şartları kabul etmiş varsayılırsınız.
 
 Aşağıda her kategori, içerdiği link sayısı ve kısa açıklamasıyla birlikte listelenmiştir.
 
-> **Toplam:** 39 kategori, 1187 link.
+> **Toplam:** 39 kategori, 1241 link.
 
 ### 🤖 Yapay Zeka Araçları
 
@@ -81,9 +81,9 @@ Aşağıda her kategori, içerdiği link sayısı ve kısa açıklamasıyla birl
 
 | Kategori | Açıklama | Link | Dosya |
 |---|---|---|---|
-| Yazılım Geliştirme Platformları / IDE / Barındırma | Kod barındırma, IDE, bulut geliştirme ortamı ve deployment/hosting platformları. | 46 | [09-yazilim-gelistirme-platformlari-ide-barindirma.md](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md) |
-| Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar | Programlama öğrenme siteleri, kod egzersizleri, algoritma bulmacaları ve interaktif kurslar. | 65 | [10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md) |
-| Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları | Siber güvenlik, OSINT (açık kaynak istihbarat), dosya/URL/malware tarama ve pentest araçları. | 88 | [11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md) |
+| Yazılım Geliştirme Platformları / IDE / Barındırma | Kod barındırma, IDE, bulut geliştirme ortamı ve deployment/hosting platformları. | 63 | [09-yazilim-gelistirme-platformlari-ide-barindirma.md](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md) |
+| Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar | Programlama öğrenme siteleri, kod egzersizleri, algoritma bulmacaları ve interaktif kurslar. | 69 | [10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md) |
+| Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları | Siber güvenlik, OSINT (açık kaynak istihbarat), dosya/URL/malware tarama ve pentest araçları. | 110 | [11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md) |
 
 ### 📚 Araştırma, Kültür & Eğlence
 
@@ -91,9 +91,9 @@ Aşağıda her kategori, içerdiği link sayısı ve kısa açıklamasıyla birl
 |---|---|---|---|
 | Film, Dizi ve Müzik Keşif / İnceleme | Film, dizi ve müzik keşfetme, inceleme, puanlama ve öneri siteleri. | 29 | [12-film-dizi-ve-muzik-kesif-inceleme.md](kategoriler/12-film-dizi-ve-muzik-kesif-inceleme.md) |
 | Kitap ve Okuma Kaynakları | E-kitap, ücretsiz kitap indirme ve okuma/kütüphane kaynakları. | 9 | [13-kitap-ve-okuma-kaynaklari.md](kategoriler/13-kitap-ve-okuma-kaynaklari.md) |
-| Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları | Akademik makale arama, bilimsel yayın veritabanları ve ansiklopedi/sözlük kaynakları. | 27 | [14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md) |
-| Kütüphane, Müze ve Kültürel Arşivler | Dijital kütüphane, müze ve kültürel arşiv/koleksiyon siteleri. | 17 | [15-kutuphane-muze-ve-kulturel-arsivler.md](kategoriler/15-kutuphane-muze-ve-kulturel-arsivler.md) |
-| Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri | Harita, coğrafya, uzay/astronomi ve bilimsel keşif/görselleştirme siteleri. | 46 | [16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md) |
+| Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları | Akademik makale arama, bilimsel yayın veritabanları ve ansiklopedi/sözlük kaynakları. | 28 | [14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md) |
+| Kütüphane, Müze ve Kültürel Arşivler | Dijital kütüphane, müze ve kültürel arşiv/koleksiyon siteleri. | 18 | [15-kutuphane-muze-ve-kulturel-arsivler.md](kategoriler/15-kutuphane-muze-ve-kulturel-arsivler.md) |
+| Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri | Harita, coğrafya, uzay/astronomi ve bilimsel keşif/görselleştirme siteleri. | 49 | [16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md) |
 | Seyahat ve Konaklama | Seyahat planlama, uçak/otel karşılaştırma ve konaklama siteleri. | 8 | [17-seyahat-ve-konaklama.md](kategoriler/17-seyahat-ve-konaklama.md) |
 | Yemek Tarifleri ve Yaşam Tarzı | Yemek tarifi ve yaşam tarzı içerikli siteler. | 6 | [18-yemek-tarifleri-ve-yasam-tarzi.md](kategoriler/18-yemek-tarifleri-ve-yasam-tarzi.md) |
 | Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler | Eğlence, vakit geçirme, ilginç/tuhaf ve rastgele keşif siteleri. | 96 | [19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md) |
@@ -110,13 +110,13 @@ Aşağıda her kategori, içerdiği link sayısı ve kısa açıklamasıyla birl
 
 | Kategori | Açıklama | Link | Dosya |
 |---|---|---|---|
-| Haber, Blog ve Teknoloji Medyası | Haber siteleri, teknoloji blogları ve medya kaynakları. | 33 | [23-haber-blog-ve-teknoloji-medyasi.md](kategoriler/23-haber-blog-ve-teknoloji-medyasi.md) |
+| Haber, Blog ve Teknoloji Medyası | Haber siteleri, teknoloji blogları ve medya kaynakları. | 35 | [23-haber-blog-ve-teknoloji-medyasi.md](kategoriler/23-haber-blog-ve-teknoloji-medyasi.md) |
 | Proje Yönetimi ve İletişim Araçları | Proje yönetimi, görev takibi ve ekip içi iletişim araçları. | 16 | [24-proje-yonetimi-ve-iletisim-araclari.md](kategoriler/24-proje-yonetimi-ve-iletisim-araclari.md) |
-| Alan Adı (Domain) Hizmetleri | Alan adı (domain) arama, satın alma ve yönetim hizmetleri. | 5 | [25-alan-adi-domain-hizmetleri.md](kategoriler/25-alan-adi-domain-hizmetleri.md) |
+| Alan Adı (Domain) Hizmetleri | Alan adı (domain) arama, satın alma ve yönetim hizmetleri. | 7 | [25-alan-adi-domain-hizmetleri.md](kategoriler/25-alan-adi-domain-hizmetleri.md) |
 | Freelance ve Dijital Hizmetler | Freelance iş bulma ve dijital hizmet pazar yeri platformları. | 2 | [26-freelance-ve-dijital-hizmetler.md](kategoriler/26-freelance-ve-dijital-hizmetler.md) |
 | Forumlar (Teknoloji, Oyun, Güvenlik, Programlama ve Diğer Konular) | Teknoloji, oyun, güvenlik, programlama ve genel konularda topluluk forumları. | 92 | [27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md](kategoriler/27-forumlar-teknoloji-oyun-guvenlik-programlama-ve-diger-konular.md) |
 | Elektronik Ürün Performans / Karşılaştırma | Elektronik ürün/donanım performans karşılaştırma ve benchmark siteleri. | 2 | [28-elektronik-urun-performans-karsilastirma.md](kategoriler/28-elektronik-urun-performans-karsilastirma.md) |
-| Duvar Kağıdı, Dosya Dönüştürme ve Çeşitli Araçlar | Duvar kağıdı, dosya format dönüştürme ve çeşitli online yardımcı araçlar. | 45 | [29-duvar-kagidi-dosya-donusturme-ve-cesitli-araclar.md](kategoriler/29-duvar-kagidi-dosya-donusturme-ve-cesitli-araclar.md) |
+| Duvar Kağıdı, Dosya Dönüştürme ve Çeşitli Araçlar | Duvar kağıdı, dosya format dönüştürme ve çeşitli online yardımcı araçlar. | 46 | [29-duvar-kagidi-dosya-donusturme-ve-cesitli-araclar.md](kategoriler/29-duvar-kagidi-dosya-donusturme-ve-cesitli-araclar.md) |
 
 ### 🎮 Oyun Geliştirme / Asset Kaynakları
 
@@ -141,7 +141,7 @@ Aşağıda her kategori, içerdiği link sayısı ve kısa açıklamasıyla birl
 
 Bu depo hem **indirildikten sonra yerel aramada**, hem de **arama motorlarında/GitHub'da** kolayca bulunabilecek şekilde yapılandırılmıştır:
 
-- **Yerel arama (indirilince):** [`INDEX.md`](INDEX.md) dosyasında 1187 linkin tamamı tek sayfada, alfabetik ve harf gruplarına göre sıralı halde bulunur. `Ctrl+F` ile site adını aratmanız yeterli. Her kategori dosyasının (`kategoriler/*.md`) başında da o kategoriye özgü **Anahtar Kelimeler** satırı bulunur; hem tarayıcı içi arama hem de dosya içi arama (grep vb.) için ek eş anlamlı terimler sağlar.
+- **Yerel arama (indirilince):** [`INDEX.md`](INDEX.md) dosyasında 1241 linkin tamamı tek sayfada, alfabetik ve harf gruplarına göre sıralı halde bulunur. `Ctrl+F` ile site adını aratmanız yeterli. Her kategori dosyasının (`kategoriler/*.md`) başında da o kategoriye özgü **Anahtar Kelimeler** satırı bulunur; hem tarayıcı içi arama hem de dosya içi arama (grep vb.) için ek eş anlamlı terimler sağlar.
 - **Arama motorları / GitHub arama için:** Her `.md` dosyası GitHub'da kendi URL'sine sahiptir ve ayrı ayrı indekslenebilir/crawl edilebilir. Deponun genel bulunabilirliğini artırmak için GitHub repo ayarlarından (Settings → General / About) aşağıdakileri eklemeniz önerilir:
   - **Description (kısa açıklama):** `Ücretsiz yapay zeka araçları, tasarım, oyun geliştirme (3D model, texture, sprite, font, ses) ve yazılım kaynakları — 1000+ linklik Türkçe kategorize edilmiş liste`
   - **Topics (etiketler):** `awesome-list` `link-list` `ai-tools` `yapay-zeka` `oyun-gelistirme` `game-dev-resources` `3d-models` `free-resources` `turkce` `siber-guvenlik` `osint` `web-development` `stok-gorseller` `font` `pixel-art` gibi 10-20 arası ilgili topic.

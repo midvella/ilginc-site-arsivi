@@ -9,3 +9,7 @@
 - [Sedo](https://sedo.com/) — Alan adı alım-satım platformu.
 - [Clou.tr](https://clou.tr) — Türkiye merkezli alan adı/hosting hizmeti sağlayıcısı.
 - [Porkbun](https://porkbun.com/products/domains) — Uygun fiyatlı alan adı (domain) kayıt ve yönetim hizmeti.
+
+- [DNSChecker](https://dnschecker.org) — DNS kayıtlarını farklı konumlardan kontrol etme.
+
+- [ViewDNS.info](https://viewdns.info) — DNS, IP ve alan adı araştırma araçları.

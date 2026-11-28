@@ -69,3 +69,11 @@
 - [IndiaBIX](https://www.indiabix.com) — Teknik mülakatlar için soru bankası.
 - [Avatto](https://www.avatto.com) — Mühendislik konularında sınavlar.
 - [Observable](https://observablehq.com) — Veriyi canlı kodla görselleştirme platformu.
+
+- [regex101](https://regex101.com/) — Düzenli ifadeleri açıklamalarla oluşturma, test etme ve hata ayıklama.
+
+- [Crontab.guru](https://crontab.guru/) — Cron zamanlama ifadelerini oluşturma ve açıklamalarını görme.
+
+- [DevDocs](https://devdocs.io/) — Programlama dilleri ve API belgelerini tek arayüzde arama.
+
+- [ExplainShell](https://explainshell.com/) — Kabuk komutlarını ve seçeneklerini kılavuz açıklamalarıyla inceleme.

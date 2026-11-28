@@ -21,3 +21,5 @@
 - [Rijksmuseum](https://www.rijksmuseum.nl) — Sanat eserlerini yüksek çözünürlükte indirme.
 - [The Public Domain Review](https://publicdomainreview.org) — Tarihin unutulmuş görsel hazineleri.
 - [WikiArt](https://www.wikiart.org) — 250 bin sanat eserinin arşivi.
+
+- [Wayback Machine](https://web.archive.org) — Web sayfalarının geçmiş arşiv kopyalarını görüntüleme.

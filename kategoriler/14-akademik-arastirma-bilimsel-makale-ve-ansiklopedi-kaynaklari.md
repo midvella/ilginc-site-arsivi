@@ -31,3 +31,5 @@
 - [Scholarpedia](http://www.scholarpedia.org/) — Akademisyenler tarafından yazılmış makaleler.
 - [WikiHow](https://www.wikihow.com) — Herhangi bir konuda rehberler ve nasıl yapılır yazıları.
 - [Crunchbase](https://www.crunchbase.com) — Girişimler ve şirketler hakkında bilgi.
+
+- [OpenAlex](https://openalex.org/) — Bilimsel araştırmalar, yazarlar ve kurumlar için açık akademik katalog.

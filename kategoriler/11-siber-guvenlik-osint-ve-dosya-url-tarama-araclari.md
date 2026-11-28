@@ -92,3 +92,47 @@
 - [Wazuh](https://github.com/wazuh/wazuh) — Açık kaynak XDR/SIEM güvenlik izleme platformu (GitHub).
 - [YARA](https://github.com/VirusTotal/yara) — Zararlı yazılımları kurallarla tanımlayıp sınıflandırma aracı (GitHub).
 - [Zeek](https://github.com/zeek/zeek) — Ağ trafiği analizi ve güvenlik izleme çerçevesi (GitHub).
+
+- [CyberChef](https://gchq.github.io/CyberChef/) — Tarayıcıda veri dönüştürme, kodlama ve analiz araçları.
+
+- [OSINT Framework](https://osintframework.com) — Açık kaynak araştırma araçlarını konulara göre keşfetme.
+
+- [IntelTechniques Tools](https://inteltechniques.com/tools/) — Açık kaynak araştırmaları için arama araçları.
+
+- [OSINT Collection](https://start.me/p/rx6EZ8/osint) — Konulara göre derlenmiş OSINT bağlantıları.
+
+- [Censys Search](https://search.censys.io) — İnternet varlıkları ve sertifikalar için arama arayüzü.
+
+- [Hurricane Electric BGP Toolkit](https://bgp.he.net) — ASN, IP blokları ve BGP yönlendirme bilgileri.
+
+- [TinEye](https://tineye.com) — Tersine görsel arama.
+
+- [Yandex Images](https://yandex.com/images) — Görsel arama ve benzer görselleri bulma.
+
+- [Bellingcat How-Tos](https://www.bellingcat.com/resources/how-tos/) — Açık kaynak araştırma ve doğrulama rehberleri.
+
+- [Exif.tools](https://exif.tools) — Görsel ve dosya üst verilerini inceleme.
+
+- [Epieos](https://epieos.com) — E-posta ve telefon bilgileri için açık kaynak araştırması.
+
+- [Ahmia](https://ahmia.fi) — Onion hizmetleri için arama motoru.
+
+- [OpenCorporates](https://opencorporates.com) — Şirketlerin kamuya açık sicil bilgilerini araştırma.
+
+- [Breadcrumbs](https://www.breadcrumbs.app) — Blokzincir işlemlerini ve adres ilişkilerini inceleme.
+
+- [Arkham Intelligence](https://arkhamintelligence.com) — Blokzincir adresleri ve işlem akışları analizi.
+
+- [OCCRP Aleph](https://aleph.occrp.org) — Belge ve kamu kayıtları üzerinde araştırma platformu.
+
+- [Search 0t.rocks](https://search.0t.rocks) — Araştırma arama motoru; 24 Kasım 2026 kontrolünde alan adı çözümlenemedi.
+
+- [LeakCheck](https://leakcheck.io) — Veri ihlali kayıtlarında hesap maruziyeti kontrolü.
+
+- [Google Hacking Database](https://www.exploit-db.com/google-hacking-database) — Güvenlik araştırmalarına yönelik arama sorguları dizini.
+
+- [OSV](https://osv.dev/) — Açık kaynak yazılım paketleri için güvenlik açığı veritabanı.
+
+- [URLhaus](https://urlhaus.abuse.ch/) — Zararlı yazılım dağıtan URL’lere ilişkin tehdit istihbaratı veritabanı.
+
+- [ThreatFox](https://threatfox.abuse.ch/) — Zararlı yazılımlarla ilişkili tehdit göstergeleri veritabanı.

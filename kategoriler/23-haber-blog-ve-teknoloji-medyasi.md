@@ -5,6 +5,7 @@
 **🔑 Anahtar Kelimeler:** haber sitesi, teknoloji haberleri, blog platformu, medya kaynağı, tech news
 
 - [Hacker News](https://news.ycombinator.com) — Teknoloji haberleri ve topluluk sitesi.
+- [Habr](https://habr.com/ru) — Yazılım geliştirme ve teknoloji üzerine Rusça makaleler yayımlayan topluluk platformu.
 - [TechCrunch](https://techcrunch.com) — Teknoloji ve girişimcilik haberleri.
 - [Wired](https://www.wired.com) — Teknoloji, kültür ve bilim haberleri.
 - [The Verge](https://www.theverge.com) — Teknoloji ve dijital kültür haberleri.
@@ -37,3 +38,5 @@
 - [ScienceDaily](https://www.sciencedaily.com) — Güncel bilim haberleri akışı.
 - [The Pudding](https://pudding.cool) — Veriyle anlatılan görsel makaleler.
 - [TÜİK Veri Portalı](https://data.tuik.gov.tr) — Türkiye'nin resmi istatistik veritabanı.
+
+- [OCCRP Investigations](https://www.occrp.org/en/investigations) — Sınır ötesi araştırmacı gazetecilik dosyaları.
