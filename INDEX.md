@@ -960,6 +960,7 @@ Bu dosya, tüm kategorilerdeki **1241 linkin** tek bir alfabetik listesidir. Bel
 - **[ResearchGate](https://www.researchgate.net/)** — Akademisyenler ve araştırmacılar için makale paylaşım ağı. <sub>· [Akademik Araştırma, Bilimsel Makale ve Ansiklopedi Kaynakları](kategoriler/14-akademik-arastirma-bilimsel-makale-ve-ansiklopedi-kaynaklari.md)</sub>
 - **[REST API Tutorial](https://restapitutorial.com)** — RESTful API'ler hakkında öğreticiler. <sub>· [Programlama Öğrenme, Kod Egzersizleri ve Bulmacalar](kategoriler/10-programlama-ogrenme-kod-egzersizleri-ve-bulmacalar.md)</sub>
 - **[Retro Bowl](https://retro-bowl.com/)** — Amerikan futbolu simülasyonu. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
+- **[Retro Games Lib](https://retrogameslib.com/)** — Tarayıcıda ücretsiz retro konsol ve el konsolu oyunları. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[Retro Games Online](https://www.retrogames.onl)** — Tarayıcıda klasik konsol/retro oyunlar oynama. <sub>· [Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[revid.ai](https://revid.ai)** — Sınırlı ücretsiz kredi sunan video üretim aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 - **[Righthair AI](https://righthair.ai)** — AI ile saç modeli deneme aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
