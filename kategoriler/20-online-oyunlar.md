@@ -91,6 +91,7 @@
 - [Watch2Gether](https://w2g.tv/) — Arkadaşlarla senkronize video/içerik izleme platformu.
 - [CurseForge – Laser Eyes (Minecraft Mod)](https://www.curseforge.com/minecraft/mc-mods/laser-eyes) — Minecraft için mod indirme sayfası.
 - [CurseForge – Viltrumite (Minecraft Mod)](https://www.curseforge.com/minecraft/mc-mods/viltrumite) — Minecraft için mod indirme sayfası.
+- [Flight Simulator – FPV Drone & Jet](https://eypensare.github.io/flight-sim/) — Tarayıcı tabanlı 3D FPV drone, SİHA ve savaş uçağı uçuş simülatörü.
 
 **⚠️ Kırılmış oyun / ROM indirme (bkz. sorumluluk reddi):**
 - [FitGirl Repacks](https://fitgirl-repacks.site) — Sıkıştırılmış/kırılmış (cracked) PC oyun "repack"leri paylaşan ünlü bir site.
