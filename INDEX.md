@@ -381,7 +381,6 @@ Bu dosya, tüm kategorilerdeki **1241 linkin** tek bir alfabetik listesidir. Bel
 - **[EZRemove AI](https://ezremove.ai)** — AI ile görsellerden nesne silme aracı. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
 
 ## F
-
 - **[Facecheck](https://facecheck.id/tr)** — Yüz tanıma ile sosyal medya hesap analizi. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
 - **[FactSlides](https://www.factslides.com)** — İlginç ve şaşırtıcı bilgiler. <sub>· [Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md)</sub>
 - **[Fake Image Detector](https://www.fakeimagedetector.com)** — Sahte görselleri tespit etme aracı. <sub>· [Siber Güvenlik, OSINT ve Dosya/URL Tarama Araçları](kategoriler/11-siber-guvenlik-osint-ve-dosya-url-tarama-araclari.md)</sub>
@@ -406,6 +405,7 @@ Bu dosya, tüm kategorilerdeki **1241 linkin** tek bir alfabetik listesidir. Bel
 - **[Flightlist](https://www.flightlist.com)** — Uçuş listeleri ve fiyat karşılaştırması. <sub>· [Seyahat ve Konaklama](kategoriler/17-seyahat-ve-konaklama.md)</sub>
 - **[Flightradar24](https://www.flightradar24.com)** — Şu an gökyüzündeki uçakları canlı takip. <sub>· [Coğrafya, Harita, Uzay ve Bilim Keşif Siteleri](kategoriler/16-cografya-harita-uzay-ve-bilim-kesif-siteleri.md)</sub>
 - **[Fliki](https://fliki.ai)** — Birden fazla video modelini tek çalışma alanında birleştiren, kredi kartsız ücretsiz plan sunan araç. <sub>· [Görsel ve Video Üretme / Düzenleme (AI Destekli)](kategoriler/04-gorsel-ve-video-uretme-duzenleme-ai-destekli.md)</sub>
+- **[Flight Simulator – FPV Drone & Jet](https://eypensare.github.io/flight-sim/)** — Tarayıcı tabanlı 3D FPV drone, SİHA ve savaş uçağı uçuş simülatörü. <sub>·[Online Oyunlar](kategoriler/20-online-oyunlar.md)</sub>
 - **[Flowbite](https://flowbite.com)** — Web bileşen kütüphanesi. <sub>· [Sunum, CV ve Web Sitesi Oluşturma](kategoriler/03-sunum-cv-ve-web-sitesi-olusturma.md)</sub>
 - **[Flutlab.io](https://flutlab.io/)** — Flutter tabanlı mobil uygulamalar için çevrimiçi IDE. <sub>· [Yazılım Geliştirme Platformları / IDE / Barındırma](kategoriler/09-yazilim-gelistirme-platformlari-ide-barindirma.md)</sub>
 - **[Flutter Templates Widgets](https://www.fluttertemplates.dev/widgets)** — Flutter geliştiricileri için widget örnekleri. <sub>· [Freelance ve Dijital Hizmetler](kategoriler/26-freelance-ve-dijital-hizmetler.md)</sub>
