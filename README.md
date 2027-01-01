@@ -97,7 +97,7 @@ Aşağıda her kategori, içerdiği link sayısı ve kısa açıklamasıyla birl
 | Seyahat ve Konaklama | Seyahat planlama, uçak/otel karşılaştırma ve konaklama siteleri. | 8 | [17-seyahat-ve-konaklama.md](kategoriler/17-seyahat-ve-konaklama.md) |
 | Yemek Tarifleri ve Yaşam Tarzı | Yemek tarifi ve yaşam tarzı içerikli siteler. | 6 | [18-yemek-tarifleri-ve-yasam-tarzi.md](kategoriler/18-yemek-tarifleri-ve-yasam-tarzi.md) |
 | Eğlence, Vakit Geçirme ve İlginç/Tuhaf Siteler | Eğlence, vakit geçirme, ilginç/tuhaf ve rastgele keşif siteleri. | 96 | [19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md](kategoriler/19-eglence-vakit-gecirme-ve-ilginc-tuhaf-siteler.md) |
-| Online Oyunlar | Tarayıcı üzerinden oynanabilen ücretsiz online oyun siteleri. | 98 | [20-online-oyunlar.md](kategoriler/20-online-oyunlar.md) |
+| Online Oyunlar | Tarayıcı üzerinden oynanabilen ücretsiz online oyun siteleri. | 100 | [20-online-oyunlar.md](kategoriler/20-online-oyunlar.md) |
 
 ### 🎓 Eğitim
 
